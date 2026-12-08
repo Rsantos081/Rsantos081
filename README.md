@@ -7,6 +7,24 @@
   </p>
 </div>
 <div align="center">
+  <h2>🏆 Conquistas</h2>
+
+  <h3>Ideathon da Recife Front End Community</h3>
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86-Vencedor-FFD700" />
+  <img src="https://img.shields.io/badge/Evento-Ideathon%20da%20Recife%20Front%20End%20Community-6F42C1" />
+  <img src="https://img.shields.io/badge/Organiza%C3%A7%C3%A3o-Recife%20Front%20End%20Community-0B66C3" />
+
+  <h3>Hackathon Recriando a Cidade</h3>
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86-Vencedor-FFD700" />
+  <img src="https://img.shields.io/badge/Evento-Hackathon%20Recriando%20a%20Cidade-6F42C1" />
+  <img src="https://img.shields.io/badge/Organiza%C3%A7%C3%A3o-Prefeitura%20do%20Recife%20%7C%20SECTI--PE-0B66C3" />
+
+  <h3>Pitch ao Negócio com IA</h3>
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86-Vencedor-FFD700" />
+  <img src="https://img.shields.io/badge/Evento-Pitch%20ao%20Neg%C3%B3cio%20com%20IA-6F42C1" />
+  <img src="https://img.shields.io/badge/Organiza%C3%A7%C3%A3o-Maur%C3%ADcio%20de%20Nassau-0B66C3" />
+</div>
+<div align="center">
   <h2>📊 Estatísticas do GitHub</h2>
   <img src="https://github-readme-stats-2y64.vercel.app/api?username=Rsantos081&show_icons=true&rank_icon=github&locale=pt-br&card_width=540&custom_title=Ruan%20Thomaz%20%7C%20Desenvolvedor%20de%20Software,%20Networking%20%26%20Build&title_color=41B883&icon_color=41B883&ring_color=41B883&text_color=FFFFFF&bg_color=0D1117&border_color=41B883&v=2" alt="Estatísticas do GitHub" />
   <br><br>
