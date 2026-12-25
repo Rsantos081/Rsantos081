@@ -38,7 +38,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <br>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
@@ -46,8 +46,9 @@
   <br>
   <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTAgMGgxMS4zOHYxMS4zN0gwWm0xMi42MiAwSDI0djExLjM3SDEyLjYyWk0wIDEyLjYyaDExLjM4VjI0SDBabTEyLjYyIDBIMjRWMjRIMTIuNjIiLz48L3N2Zz4%3D" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTYuOCAxMHYuN2wuMy42di40bC0uNi40aC0uNGwtLjMtLjQtLjMtLjVhMyAzIDAgMCAxLTIuMyAxcS0xIDAtMS42LS41YTIgMiAwIDAgMS0uNi0xLjVxMC0xIC43LTEuNy44LS42IDItLjZsMS43LjN2LS42cTAtLjktLjMtMS4zLS40LS40LTEuMy0uNGwtLjkuMS0uOS4zLS4yLjFoLS4ybC0uMS0uMnYtLjdsLjItLjEgMS0uNEw0IDQuOHExLjQgMCAyIC43LjcuNS43IDJ6bS0zLjMgMS4yaC44bC44LS42LjMtLjVWOWwtLjctLjJINHEtLjkgMC0xLjIuMy0uNC4zLS40IDEgMCAuNS4zLjh0LjguM202LjQgMS0uMy0uMi0uMS0uMy0yLTYuMXYtLjRxMC0uMi4yLS4yaC44bC4zLjEuMi4zIDEuMyA1LjMgMS4yLTUuMy4yLS4zSDEzbC4xLjMgMS4zIDUuNCAxLjQtNS40LjEtLjNIMTdsLjIuMXYuNGwtMiA2LjFxMCAuMy0uMi4zbC0uMy4xaC0xbC0uMS0uNC0xLjMtNS4xLTEuMiA1LjFxMCAuMy0uMi4zbC0uMy4xem0xMC4zLjFBNSA1IDAgMCAxIDE4IDEybC0uMi0uM1YxMWwuMS0uMmguNGE0IDQgMCAwIDAgMS44LjRxLjcgMCAxLjItLjJhMSAxIDAgMCAwIC40LS44bC0uMi0uNS0uOC0uNS0xLjItLjNxLS45LS4zLTEuMy0uOGEyIDIgMCAwIDEtLjQtMS4yTDE4IDZsLjYtLjYuOC0uNCAxLjYtLjFoLjVsLjguMy4yLjIuMS4zVjZxMCAuMi0uMi4yaC0uM2wtMS41LS40LTEgLjJxLS40LjMtLjQuN3QuMi42cS4yLjMuOS40bDEuMS40cS45LjMgMS4yLjguNC41LjQgMXQtLjIgMS0uNi43cS0uMy4zLS45LjV6bTEuNSA0QTE3LjYgMTcuNiAwIDAgMSAuMSAxNC42cS0uMi0uNi4zLS40YTI0IDI0IDAgMCAwIDIxIDEuM2MuNC0uMi43LjMuMy42bTEtMS4zYy0uMi0uNS0yLjEtLjItMy0uMXEtLjQgMCAwLS40YzEuNS0xIDQtLjggNC4yLS40czAgMi44LTEuNSA0cS0uNC4yLS4zLS4xYy4zLS44IDEtMi42LjctMyIvPjwvc3ZnPg%3D%3D" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </div>
 <div align="center">
